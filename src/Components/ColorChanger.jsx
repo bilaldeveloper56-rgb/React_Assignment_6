@@ -5,7 +5,10 @@ const ColorChanger = () => {
   const [bgColor, setBgColor] = useState("bg-gray-300");
 
   return (
-    <div className={`${bgColor} h-100 flex justify-center items-center gap-5`}>
+    <div className={`${bgColor} h-100 flex flex-col justify-center items-center gap-5`}>
+      <h1 className="text-3xl font-bold">Background Color Change</h1>
+      <div className="flex gap-5">
+
       <Button
         onclick={() => {
           setBgColor("bg-red-600");
@@ -30,6 +33,7 @@ const ColorChanger = () => {
         }}
         text={"Reset"}
       />
+      </div>
     </div>
   );
 };
